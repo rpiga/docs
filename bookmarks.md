@@ -19,6 +19,8 @@ https://www.howtogeek.com/the-things-i-do-right-after-installing-linux/
 
 https://toolsana.com/blog/secure-ubuntu-24-04-installation-guide/
 
+https://oneuptime.com/blog/post/2026-03-02-transfer-files-android-ubuntu/view
+
 ---
 
 ## Timeshift
